@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workshops</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .workshop-section {
+      text-align: center;
+      padding: 50px 10%;
+    }
+
+    .workshop-section h1 {
+      font-size: 2.2em;
+      color: #2e3d2e;
+      margin-bottom: 15px;
+    }
+
+    .workshop-section p {
+      font-size: 1.1em;
+      color: #333;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    .workshop-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .workshop-gallery img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .workshop-gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    @media (max-width: 900px) {
+      .workshop-gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .workshop-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <img src="images/home/logo.png" alt="SilverLink Logo">
+      </div>
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT US</a>
+      </nav>
+    </header>
+
+  <section class="workshop-section">
+    <h1>Welcome to our workshops!</h1>
+    <p>
+      Join us to create, volunteer and share stories across generations.
+    </p>
+
+    <div class="workshop-gallery">
+      <img src="images/workshops/1.jpg" alt="Workshop activity 1">
+      <img src="images/workshops/2.jpg" alt="Workshop activity 2">
+      <img src="images/workshops/3.jpg" alt="Workshop activity 3">
+    </div>
+  </section>
+</body>
+</html>

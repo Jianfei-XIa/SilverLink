@@ -1,0 +1,467 @@
+/* 基本样式 */
+body {
+  font-family: 'Georgia', serif;
+  background-color: #fafafa;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header 区域 */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #fff;
+}
+
+/* 左上角 Logo（艺术字风格） */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 70px;       /* 从原来的 48px 调大一点 */
+  width: auto;
+  object-fit: contain;
+  transform: scale(1.4); /* 放大 1.4 倍 */
+  transform-origin: left center; /* 从左侧放大，不会挤到右边导航 */
+}
+
+
+
+/* 右上角导航按钮 */
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #000;
+  border: 2px solid #ff8b8b;
+  border-radius: 6px;
+  font-weight: bold;
+  padding: 6px 14px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: #ffe6e6;
+}
+
+/* 第一行三张大图 */
+.top-images {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.top-images img {
+  width: 30%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* 中间宣传语 */
+.tagline {
+  margin: 30px auto;
+  font-size: 22px;
+  width: 70%;
+  background: linear-gradient(90deg, #fff6f6, #ffffff, #fff6f6);
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-family: 'Georgia', serif;
+  color: #333;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+
+
+/* 第二行三张图（略小） */
+.bottom-section {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 30px 0 50px;
+}
+
+/* 每个图片卡片 */
+.image-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 按钮 */
+.image-card .btn {
+  margin-bottom: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid #ff8b8b;
+  padding: 6px 16px;
+  border-radius: 6px;
+  color: #333;
+  transition: background-color 0.3s;
+}
+
+.image-card .btn:hover {
+  background-color: #ffe5e5;
+}
+
+/* 第二行图片略小 */
+.image-card img {
+  width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* ---------- Donate Section ---------- */
+footer.donate-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fffaf8;        /* 柔和浅粉底 */
+  padding: 20px 50px;
+  border-top: 1.5px solid #f5c7c7;   /* 与按钮颜色呼应 */
+  margin-top: 50px;
+}
+
+.donate-text {
+  text-align: left;
+  max-width: 70%;
+  color: #444;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.donate-btn {
+  background-color: #ffecec;
+  color: #444;
+  border: 1.5px solid #f3bebe;
+  padding: 12px 24px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.donate-btn:hover {
+  background-color: #ff6b6b;
+  transform: scale(1.05);
+}
+
+/* ========== About Us Page ========== */
+
+/* 顶部大图 */
+.about-hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.about-hero img {
+  width: 70%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  margin-top: 10px;
+}
+
+
+/* 主体文字部分 */
+.about-content {
+  max-width: 70%;
+  margin: 40px auto;
+  line-height: 1.8;
+  color: #333;
+  font-size: 17px;
+  text-align: left;
+}
+
+.about-content h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* 联系方式块 */
+.contact-block {
+  background-color: #fff9f9;
+  border-top: 2px solid #ffdede;
+  text-align: center;
+  padding: 30px 0 40px;
+  margin-top: 60px;
+}
+
+.contact-block h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.contact-block p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ========== Appointment Page (Updated with Table) ========== */
+
+.appointment-hero {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.appointment-hero img {
+  width: 90%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.appointment-intro {
+  text-align: center;
+  margin: 40px auto;
+  max-width: 70%;
+  color: #333;
+}
+
+.appointment-intro h1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.appointment-form {
+  max-width: 650px;
+  margin: 0 auto 80px;
+  padding: 30px;
+  background-color: #fffaf9;
+  border: 1.5px solid #ffdede;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.appointment-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.appointment-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+  color: #444;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.appointment-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* 表格样式 */
+.session-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.session-table th {
+  background-color: #ffeaea;
+  color: #333;
+  padding: 10px;
+  text-align: center;
+  font-weight: 600;
+  border: 1px solid #f5dada;
+}
+
+.session-table td {
+  border: 1px solid #f5dada;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.session-table select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.checkbox {
+  margin-top: 15px;
+}
+
+.appointment-form button {
+  background-color: #ffdede;
+  color: #333;
+  border: 1.5px solid #ffbcbc;
+  padding: 10px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+/* 表格下方的 Note 样式 */
+.session-note {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+  background-color: #fff5f5;
+  border-left: 4px solid #ffbcbc;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+
+.appointment-form button:hover {
+  background-color: #ffc4c4;
+}
+
+.after-submit {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 20px;
+  color: #555;
+  line-height: 1.6;
+}
+
+
+/* ========== Gallery Page ========== */
+
+.gallery-intro {
+  text-align: center;
+  margin: 40px auto;
+  max-width: 75%;
+  color: #333;
+  line-height: 1.7;
+}
+
+.gallery-intro h1 {
+  color: #222;
+  font-size: 28px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 固定三列 */
+  gap: 20px;
+  max-width: 90%;
+  margin: 0 auto 80px;
+  justify-items: center;
+}
+
+.gallery-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;  /* 让每张图是正方形 */
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+
+/* 响应式：平板和手机自动变为两列或一列 */
+@media (max-width: 900px) {
+  .gallery-grid {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    column-count: 1;
+  }
+}
+
+/* ===========================
+   Workshops Page
+   =========================== */
+.workshop-section {
+  text-align: center;
+  padding: 50px 10%;
+}
+
+.workshop-section h1 {
+  font-size: 2.2em;
+  color: #2e3d2e;
+  margin-bottom: 15px;
+}
+
+.workshop-section p {
+  font-size: 1.1em;
+  color: #333;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.workshop-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+.workshop-gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.workshop-gallery img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* 响应式布局 */
+@media (max-width: 900px) {
+  .workshop-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .workshop-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
